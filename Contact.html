@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <tittle>Contact- Veterinary Hub</tittle>
+       <style>
+        body{
+            background-color: #fff8dc;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            text-align:center;
+            color: goldenrod;
+        }
+        .form-container{
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1)
+        }
+        input, textarea{
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        button{
+            background-color: goldenrod;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #b8860b;
+        }
+        .navbar {
+         background-color: goldenrod;
+         padding: 15px;
+         display: flex;
+         justify-content: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+        .navbar a:hover{
+            text-decoration: underline;
+        }
+       </style> 
+    </head>
+    <body>
+        <div class="navbar">
+            <a href="vet.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="learn.html">Learn</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <h1>Contact Us</h1>
+
+        <div class="form-container">
+            <form>
+                <label>Name:</label>
+                <input type="text" name="name"required>
+                <label>Email:</label>
+                <input type="email" name="email" required>
+                <label>Message</label>
+                <textarea rows="5" name="message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </body>
+</html>
